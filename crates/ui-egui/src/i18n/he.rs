@@ -370,7 +370,7 @@ pub(super) const TABLE: &[(&str, &str)] = &[
     ("Import bitmap...", "ייבוא מפת סיביות..."),
     ("Import vector graphics...", "ייבוא גרפיקה וקטורית..."),
     ("Imported", "יובא"),
-    ("Include preview.png", "כלול preview.png"),
+    ("Include preview.png", "הכללת preview.png"),
     ("Information", "מידע"),
     ("Inner box", "תיבה פנימית"),
     ("Input parameters", "פרמטרי קלט"),

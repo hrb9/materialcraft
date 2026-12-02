@@ -39,6 +39,17 @@ pub fn set_language(code: &str) {
     CURRENT.store(LANGUAGES.iter().position(|l| l.code == norm).unwrap_or(0), Ordering::Relaxed);
 }
 
+/// Whether `code` has usable font coverage on the current target.
+///
+/// On `wasm32`, Hebrew is excluded until an approved Hebrew font is bundled with the web build.
+pub fn is_available(code: &str) -> bool {
+    is_available_for_target(code, cfg!(target_arch = "wasm32"))
+}
+
+fn is_available_for_target(code: &str, is_wasm: bool) -> bool {
+    !(is_wasm && code == "he")
+}
+
 /// The current UI language.
 pub fn current() -> &'static Language {
     LANGUAGES.get(CURRENT.load(Ordering::Relaxed)).unwrap_or(&LANGUAGES[0])
@@ -95,12 +106,17 @@ pub fn trf(template: &str, args: &[(&str, &dyn Display)]) -> String {
 
 /// The supported language for a locale such as "ar-EG", "ar-SA", "he-IL" ("en" when none matches).
 pub fn language_for_locale(locale: &str) -> &'static str {
+    language_for_locale_for_target(locale, cfg!(target_arch = "wasm32"))
+}
+
+fn language_for_locale_for_target(locale: &str, is_wasm: bool) -> &'static str {
     let lang = locale.split(['-', '_', '.', '@']).next().unwrap_or("").to_ascii_lowercase();
-    match lang.as_str() {
+    let code = match lang.as_str() {
         "ar" => "ar",
         "he" | "iw" => "he",
         l => LANGUAGES.iter().find(|x| x.code == l).map_or("en", |x| x.code),
-    }
+    };
+    if is_available_for_target(code, is_wasm) { code } else { "en" }
 }
 
 /// The operating system's (or browser's) UI language, for the first run.
@@ -127,6 +143,16 @@ mod tests {
         assert_eq!(language_for_locale("iw"), "he");
         assert_eq!(language_for_locale("en-US"), "en");
         assert_eq!(language_for_locale("fr-FR"), "en");
+    }
+
+    #[test]
+    fn hebrew_excluded_on_wasm_without_bundled_font() {
+        assert!(is_available_for_target("he", false));
+        assert!(!is_available_for_target("he", true));
+        assert_eq!(language_for_locale_for_target("he-IL", false), "he");
+        assert_eq!(language_for_locale_for_target("he-IL", true), "en");
+        assert_eq!(language_for_locale_for_target("iw", true), "en");
+        assert_eq!(crate::state::Prefs::default().language, "en");
     }
 
     #[test]

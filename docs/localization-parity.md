@@ -9,7 +9,7 @@ so catalogs can be added without touching callers. Today only English ships.
 |---|---|---|---|
 | English | `en` | Complete | Source language |
 | Arabic | `ar` | Complete | Full UI translation table (`crates/ui-egui/src/i18n/ar.rs`), system font fallbacks (Segoe UI / SF Arabic / Noto Sans Arabic), live language picker in Preferences |
-| Hebrew | `he` | Complete | Full UI translation table (`crates/ui-egui/src/i18n/he.rs`), system font fallbacks (Segoe UI / SF Hebrew / Noto Sans Hebrew), RTL chrome & docking, live language picker in Preferences |
+| Hebrew | `he` | Complete (desktop) | Full UI translation table (`crates/ui-egui/src/i18n/he.rs`), desktop system font fallbacks (Segoe UI / SF Hebrew / Noto Sans Hebrew), RTL chrome & docking, live language picker in Preferences (excluded on web until a bundled Hebrew font is added) |
 | French, German, Spanish, Portuguese (Brazil), Italian | `fr`, `de`, `es`, `pt-br`, `it` | Not started | Planned with the shared craft-i18n catalogs |
 | Japanese, Chinese (Simplified), Korean | `ja`, `zh-hans`, `ko` | Not started | Needs the craft-fonts CJK faces (`CRAFT_FONTS_DIR`), as in TextureCraft |
 

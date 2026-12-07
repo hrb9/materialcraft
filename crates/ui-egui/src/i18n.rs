@@ -99,6 +99,6 @@ mod tests {
     #[test]
     fn hebrew_is_embedded_without_a_checkout() {
         let hebrew = super::I18N.from_code("he").filter(|lang| super::I18N.code(*lang) == "he");
-        assert!(hebrew.is_some_and(|lang| super::I18N.t(lang, "2D View") == "תצוגת דו-ממד"));
+        assert!(hebrew.is_some_and(|lang| super::I18N.t(lang, "2D View") == "תצוגה דו-ממדית"));
     }
 }

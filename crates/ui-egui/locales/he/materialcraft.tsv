@@ -151,7 +151,7 @@
 	Compute nodes thumbnails	חישוב תמונות ממוזערות של צמתים
 	Computed {count} graph(s) in {ms} ms	חושבו {count} גרפים ב-{ms} מ"ש
 	Computing...	חישוב...
-	Connect an input to see its histogram	חבר קלט כדי לראות את ההיסטוגרמה שלו
+	Connect an input to see its histogram	יש לחבר קלט כדי לראות את ההיסטוגרמה שלו
 	Console	מסוף
 	Constant	קבוע
 	Control	בקרה
@@ -216,7 +216,7 @@
 	Download	הורדה
 	Downloaded	הורדה הושלמה
 	Downloads the SBS and resources together in a ZIP.	הורדת קובץ ה-SBS והמשאבים יחד בארכיון ZIP.
-	Draw the UV layout of the 3D view's mesh over the image	שרטט את פריסת ה-UV של רשת התצוגה התלת-ממדית מעל התמונה
+	Draw the UV layout of the 3D view's mesh over the image	שרטוט פריסת ה-UV של רשת התצוגה התלת-ממדית מעל התמונה
 	Drop to apply graph outputs	שחרור להחלת פלטי הגרף
 	Duplicate	שכפול
 	Duplicate selection	שכפול בחירה
@@ -530,8 +530,8 @@
 	Recent packages	חבילות אחרונות
 	Recent packages list contains	רשימת החבילות האחרונות מכילה
 	Red	אדום
-	Redo	חזרה על פעולה
-	Redo (Ctrl+Y)	חזרה על פעולה (Ctrl+Y)
+	Redo	ביצוע מחדש
+	Redo (Ctrl+Y)	ביצוע מחדש (Ctrl+Y)
 	Refresh	רענון
 	Relative to input	יחסי לקלט
 	Relative to parent	יחסי לאב
@@ -552,7 +552,7 @@
 	Render width	רוחב רינדור
 	Renderer	מנוע רינדור
 	Renderer settings	הגדרות מנוע רינדור
-	Repeat the image to check its tiling	חזור על התמונה כדי לבדוק את הריצוף שלה
+	Repeat the image to check its tiling	חזרה על התמונה לבדיקת הריצוף שלה
 	Report a bug	דיווח על תקלה
 	Report a bug...	דיווח על תקלה...
 	Reset	איפוס
@@ -627,7 +627,7 @@
 	Selected pixels	פיקסלים נבחרים
 	Selected range	טווח נבחר
 	Send to TextureCraft	שליחה אל TextureCraft
-	Sent to TextureCraft: find it on the shelf under My smart materials	נשלח אל TextureCraft: תמצא אותו במדף תחת החומרים החכמים שלי
+	Sent to TextureCraft: find it on the shelf under My smart materials	נשלח אל TextureCraft: זמין במדף תחת "החומרים החכמים שלי"
 	Set a node as the root	הגדרת צומת כשורש
 	Set as output node	הגדרה כצומת פלט
 	Set as root	הגדרה כשורש
@@ -646,7 +646,7 @@
 	Show the environment behind the mesh	הצגת הסביבה מאחורי הרשת
 	Show the image in the proportions of the graph's physical size	הצגת התמונה בפרופורציות של הגודל הפיזי של הגרף
 	Show the library as a list	הצגת הספרייה כרשימה
-	Showing	מציג
+	Showing	הצגת
 	Shown on the mesh	מוצג על הרשת
 	Side	צד
 	Sine	סינוס
@@ -726,8 +726,8 @@
 	UV scale V	קנה מידה UV בציר V
 	UVs	קואורדינטות UV
 	Unbind	ניתוק קישור
-	Undo	ביטול
-	Undo (Ctrl+Z)	ביטול (Ctrl+Z)
+	Undo	ביטול פעולה
+	Undo (Ctrl+Z)	ביטול פעולה (Ctrl+Z)
 	Undo history (steps)	היסטוריית ביטול (צעדים)
 	Uniform Color	צבע אחיד
 	Unlit	ללא תאורה
